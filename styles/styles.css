@@ -8,7 +8,6 @@ The instructions describe the missing styling and layout that is needed; you wil
 
 /****************** page defaults ******************/
 * {
-    outline: 1px solid red;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -80,6 +79,10 @@ h3 {
     font-weight: bold;
 }
 
+p{
+    padding-bottom: 15px;
+}
+
 
 /****************** site-wide styling ******************/
 
@@ -100,12 +103,15 @@ h3 {
 header img {
     width: 30px;
     height: 30px;
+    margin: 10px;
 }
 
 h1 {
-    display: flex;
-    flex: 2;
-    justify-content: flex-start;
+    line-height: 50px;
+}
+
+h2{
+    padding-top: 30px;
 }
 
 header a {
@@ -113,7 +119,11 @@ header a {
     font-size: 18px;
 }
 
-.flex {
+header nav{
+    margin-left: auto;
+}
+
+header ul.flex{
     gap: 15px;
 }
 
@@ -121,13 +131,10 @@ header, footer {
     background-color: #c74365;
 }
 main{
-    padding-top:30px;
-    padding-bottom: 15px;
+    margin-top:30px;
+    margin-bottom: 15px;
 }
 footer .fixed-width {
-    display: flex;
-    flex-direction: column;
-    gap:15px;
     padding: 15px;
 }
 
@@ -140,10 +147,16 @@ footer .fixed-width {
 
 /*** INSERT YOUR WORK BELOW: ***/
 
+.italics{
+    font-style: italic;
+}
 
 
-
-
+article {
+    background-color: #C4C4C4;
+    padding: 15px;
+    margin-bottom: 15px;
+}
 
 
 
@@ -160,12 +173,36 @@ footer .fixed-width {
 */
 
 /*** INSERT YOUR WORK BELOW: ***/
+.wide-column {
+    width: 420px;
+}
 
+.narrow-column {
+    width: 180px;
+}
 
+.wide-column .flex img {
+    width: 120px;
+}
 
+.labels{
+    font-weight: bold;
+    width: 70px;
+    text-align: right;
+    padding-right: 15px;
+}
 
+.light-background {
+    background-color: #C4C4C4;
+    height: 140px;
+    margin-top: 30px;
+}
 
-
+.light-background h2 {
+    margin-top: 10px;
+    margin-left: 15px;
+    padding-bottom: 15px;
+}
 /****************** form styling ******************/
 
 /***  INSTRUCTIONS:
@@ -182,13 +219,36 @@ footer .fixed-width {
 
 /*** INSERT YOUR WORK BELOW: ***/
 
+form {
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
 
+form label {
+    display: block;
+    font-weight: bold;
+    text-align: center;
+}
 
+form input {
+    width: 100px;
+}
 
+form .flex {
+    gap: 15px;
+}
 
+form button {
+    height: 21px;
+    width: 100px;
+    margin-top: 30px;
+    margin-left: 500px;
+    border: 1px solid grey;
+    background-color: white;
+    border-radius: 4px;
+    font-family: 'Roboto', sans-serif;
+}
 
-
-
-
-
-
+form button:hover {
+    background-color: grey;
+}
